@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&display=swap');
+
+/*paleta de cores */
+:root {
+  --cor-principal: #303830; 
+  --cor-destaque: #f4eed3; 
+}
+
+* {
+  font-family: "Inconsolata", monospace;
+}
+
+body {
+  background-color: var(--cor-destaque);
+  color: var(--cor-principal);
+}
+
+a {
+  color: var(--cor-principal);
+  text-decoration: none;
+}
+
+/*cabeçalho */
+.cabecalho {
+  background-color: var(--cor-principal);
+  color: var(--cor-destaque);
+}
+
+.menu-nav .nav-link {
+  color: var(--cor-destaque);
+  font-size: 18px;
+}
+
+.menu-nav:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
+.btn-seguir {
+  background-color: var(--cor-destaque);
+  color: var(--cor-principal);
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-seguir:hover {
+  background-color: var(--cor-destaque);
+  color: var(--cor-principal);
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
+/*projetos */
+.obra img {
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.obra p {
+  text-align: justify;
+  color: var(--cor-principal);
+}
+
+.obra:hover img {
+  transform: scale(1.03);
+}
+
+/*rodape */
+.rodape {
+  background-color: var(--cor-principal);
+  color: var(--cor-destaque);
+}
